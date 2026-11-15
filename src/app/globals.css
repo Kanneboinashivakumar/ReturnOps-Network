@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+/* RepairOps design tokens — derived from UI reference pack (REF-016, REF-045, REF-011). */
+@theme {
+  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --color-plum-950: #210830;
+  --color-plum-900: #2a0a35;
+  --color-plum-800: #3b1048;
+  --color-plum-700: #4a1570;
+  --color-plum-600: #5b1a7a;
+  --color-plum-500: #7a3a9a;
+  --color-violet-brand: #6d28d9;
+  --color-lilac-50: #faf7fc;
+  --color-lilac-100: #f3eaf8;
+  --color-lilac-200: #eee6f3;
+  --color-lilac-300: #dcc9ea;
+  --color-ink: #1d1426;
+  --color-muted: #6b5f78;
+}
+
+body {
+  background: var(--color-lilac-50);
+  color: var(--color-ink);
+}
+
+html:has(.landing-page) {
+  scroll-behavior: smooth;
+}
+
+.landing-page [id] {
+  scroll-margin-top: 6rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html:has(.landing-page) {
+    scroll-behavior: auto;
+  }
+}
+
+@utility card {
+  @apply rounded-2xl border border-lilac-200 bg-white shadow-[0_1px_2px_rgba(42,10,53,0.04),0_4px_16px_rgba(42,10,53,0.04)];
+}
+@utility btn {
+  @apply inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-sm font-semibold transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-plum-500 disabled:cursor-not-allowed disabled:opacity-50;
+}
+@utility btn-primary {
+  @apply inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-sm font-semibold transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-plum-500 disabled:cursor-not-allowed disabled:opacity-50 bg-plum-600 text-white hover:bg-plum-700;
+}
+@utility btn-secondary {
+  @apply inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-sm font-semibold transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-plum-500 disabled:cursor-not-allowed disabled:opacity-50 border border-lilac-300 bg-white text-plum-700 hover:bg-lilac-100;
+}
+@utility btn-ghost {
+  @apply inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-sm font-semibold transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-plum-500 disabled:cursor-not-allowed disabled:opacity-50 text-plum-700 hover:bg-lilac-100;
+}
+@utility input {
+  @apply w-full rounded-xl border border-lilac-300 bg-white px-3.5 py-2.5 text-sm text-ink placeholder:text-muted/70 focus:border-plum-500 focus:outline-none focus:ring-2 focus:ring-plum-500/20;
+}
+@utility label {
+  @apply mb-1.5 block text-sm font-medium text-ink;
+}
+@utility pill {
+  @apply inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-xs font-semibold;
+}

@@ -1,0 +1,22 @@
+{
+  "project": "RepairOps Network",
+  "version": "0.1",
+  "created": "2026-11-13",
+  "documents": [
+    "README.md",
+    "AGENTS.md",
+    "docs/PROJECT_MEMORY.md",
+    "docs/PRD.md",
+    "docs/IMPLEMENTATION_PLAN.md",
+    "docs/ARCHITECTURE.md",
+    "docs/AI_ORCHESTRATION.md",
+    "docs/API_CONTRACTS.md",
+    "docs/DATA_MODEL.md",
+    "docs/UI_REFERENCE_GUIDE.md",
+    "docs/SECURITY_PRIVACY_SAFETY.md",
+    "docs/TEST_PLAN.md",
+    "docs/DECISIONS.md",
+    "docs/CHANGELOG.md"
+  ],
+  "status": "Documentation baseline; no code or live integrations included"
+}
